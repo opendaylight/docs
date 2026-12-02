@@ -73,7 +73,7 @@ You still have to reach for ``SchemaNode``-family types when:
    argument (e.g. ``DataSchemaContext.dataSchemaNode()`` in yangtools'
    ``yang-data-util``, used for XML/JSON codec resolution).
 -  The thing you need genuinely has no ``EffectiveStatement``-side
-   equivalent yet - see pattern 9, "know where to stop", before spending
+   equivalent yet - see pattern 8, "know where to stop", before spending
    time trying to force one.
 
 Key vocabulary
@@ -128,7 +128,7 @@ Key vocabulary
        ``DataSchemaNode`` via ``toDataSchemaNode()``; ``DataCompat`` extends
        it and adds ``toDataNodeContainer()`` for statements that are also
        old-model containers. Useful as an escape hatch when a caller you
-       don't control (yet) still needs the old type - but check pattern 10
+       don't control (yet) still needs the old type - but check pattern 9
        before assuming you need it at every call site that compiles with
        it.
 
@@ -620,19 +620,16 @@ statement-level metadata (status, description, config, mandatory, type).
 The migration touched roughly fifteen files; rather than listing every one,
 this section shows where each pattern above actually came from.
 
-Patterns 6 and 8 together: ``CheckUpdateFrom``
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Pattern 6: ``CheckUpdateFrom``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ``CheckUpdateFrom`` walks an old and a new module in lock-step via two
 ``SchemaInferenceStack`` instances, and used to pass a ``(oldNode,
 newNode)`` pair of ``DataSchemaNode`` into every one of its dozen or so
 ``checkXxx()`` methods. Once the walk itself was migrated to
-``EffectiveStatement`` (via ``DataSchemaCompat``, pattern 2), each check
-method was simplified to read its own inputs directly off
-``oldSchemaIS.currentStatement()``/``newSchemaIS.currentStatement()``
-instead (pattern 8), and substatement lookups like ``when``/``must``
-switched to the generic search (pattern 6) - see ``checkWhen()`` in
-pattern 8's own code sample above for the exact before/after.
+``EffectiveStatement`` (via ``DataSchemaCompat``, pattern 2), substatement
+lookups like ``when``/``must`` across those same methods switched to the
+generic search (pattern 6) instead of a hand-rolled loop per check.
 
 Pattern 7: dropping defensive guards for ``Module``/``Submodule``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -692,10 +689,10 @@ CaseEffectiveStatement`` condition - trading type safety for four fewer
 copies of twelve lines each. See pattern 5's own closing note for the
 general version of this trade-off.
 
-All three of pattern 9's boundaries, found in LYV
+All three of pattern 8's boundaries, found in LYV
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Pattern 9's recurring "no equivalent" boundaries were found here, not
+Pattern 8's recurring "no equivalent" boundaries were found here, not
 invented for the guide:
 
 -  Default-value layering: ``Line.resolvePathAndType()`` and
@@ -709,10 +706,10 @@ invented for the guide:
 -  Codec/parser library boundary: ``TrackingXmlParserStream``'s
    ``translateValueByType()`` bridges to ``TypedDataSchemaNode`` at exactly
    the one call into yangtools' ``XmlCodecFactory.codecFor()`` - see
-   pattern 9's own code sample above, which is this exact method.
+   pattern 8's own code sample above, which is this exact method.
 
-Pattern 10: the post-migration sweep
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Pattern 9: the post-migration sweep
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 After the bulk of LYV's migration landed, two follow-up commits swept the
 whole project for ``instanceof DataSchemaCompat``/``.toDataSchemaNode()``
@@ -720,7 +717,7 @@ and ``instanceof EffectiveStatementEquivalent`` and found four and three
 further call sites (respectively) where the bridge was no longer needed,
 once the full picture of which statement kinds could actually reach that
 code was known. ``ModulePrinter.doPrintMandatory()`` (shown in pattern
-10's own code sample above) was one of them.
+9's own code sample above) was one of them.
 
 Rolling this out across repositories
 --------------------------------------

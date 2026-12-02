@@ -104,6 +104,15 @@ linkcheck_rate_limit_timeout = 60.0  # Wait time after rate limit
 nitpicky = True
 release = version
 
+# Pygments' JavaLexer cannot parse some valid, modern Java syntax (a method
+# call used as the iterable in an enhanced for-loop, `Collection<? extends X>`
+# wildcard-generic return types, ...). It falls back to relaxed-mode lexing
+# and still highlights the block correctly, but Sphinx reports the first
+# failure as a warning, which -W turns into a hard build failure. Suppress
+# just this one warning subtype rather than rewriting valid code snippets to
+# dodge a lexer limitation.
+suppress_warnings = ['misc.highlighting_failure']
+
 spelling_warning = True
 spelling_exclude_patterns = ['release-notes/release-notes-*', 'release-notes/projects/*']
 
