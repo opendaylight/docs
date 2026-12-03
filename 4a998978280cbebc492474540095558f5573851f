@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f8657af_b562e587",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8449
+      },
+      "writtenOn": "2026-12-03T13:18:57Z",
+      "side": 1,
+      "message": "gitlint: commands[0]\u003e gitlint\n1: T1 Title exceeds max length (52\u003e50): \"Add SchemaNode to EffectiveStatement migration guide\"\n4: B1 Line exceeds max length (73\u003e72): \"SchemaNode-family API (SchemaNode, RpcDefinition, NotificationDefinition,\"\n5: B1 Line exceeds max length (73\u003e72): \"DataSchemaNode, and so on) with DeclaredStatement/EffectiveStatement, for\"\n23: B1 Line exceeds max length (77\u003e72): \"it turned out lighty-core itself never called them), lighty-netconf-simulator\"\ngitlint: exit 4 (0.14 seconds) /home/runner/work/docs/docs\u003e gitlint pid\u003d2691",
+      "revId": "4a998978280cbebc492474540095558f5573851f",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    }
+  ]
+}
