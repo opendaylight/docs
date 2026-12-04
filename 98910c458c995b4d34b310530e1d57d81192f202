@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a83428bf_005ca207",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "gitlint still fails on PS4: title is 52 chars (max 50). E.g. \"Add SchemaNode migration guide\".",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "34188b1e_25e9c235",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
@@ -29,6 +46,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "gitlint B1: 73 \u003e 72 chars (also next line).",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5862f9e2_d6a82fbe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "gitlint B1: 73 \u003e 72 chars (also next line).",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
@@ -54,6 +88,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "563b7e94_7c0daee8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "Says \"ten migration patterns\" (incl. a \"position-tracking stack\" one), but the document has nine and none of them is that. Please sync the message with the doc.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f4f816ad_3e4321e3",
         "filename": "/COMMIT_MSG",
         "patchSetId": 4
@@ -63,6 +114,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "gitlint B1: 77 \u003e 72 chars.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "601e6d34_76d51196",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "gitlint B1: 77 \u003e 72 chars.",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
@@ -105,6 +173,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "483e7290_d85f6659",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "EffectiveModelContext.getModuleStatements() returns ModuleEffectiveStatement directly, so no need to bridge via Module: iterate effectiveModelContext.getModuleStatements().values().",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1bb2a345_5ccf5ee6",
         "filename": "docs/developer-guides/migrating-from-schemanode.rst",
         "patchSetId": 4
@@ -114,6 +199,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "Pattern 2 has no instanceof EffectiveStatementEquivalent guard - wrong cross-reference.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97a4e8ee_9b2d2c32",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "Pattern 2 has no instanceof EffectiveStatementEquivalent guard - wrong cross-reference.",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
@@ -139,6 +241,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "26687851_aafd77cd",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "IdentitySchemaNode.getIdentities() does not exist (only getBaseIdentities()).",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5dd15b26_4a254d2e",
         "filename": "docs/developer-guides/migrating-from-schemanode.rst",
         "patchSetId": 4
@@ -148,6 +267,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "Inaccurate: TypeDefinitionAware is also implemented by TypeEffectiveStatement (via TypeDefinitionCompat), so codecFor() is not old-model-only. The real reason for the bridge is default-value layering (TypedDataSchemaNode.typeDefinition()).",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9d5a31d_5b78fcd9",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "Inaccurate: TypeDefinitionAware is also implemented by TypeEffectiveStatement (via TypeDefinitionCompat), so codecFor() is not old-model-only. The real reason for the bridge is default-value layering (TypedDataSchemaNode.typeDefinition()).",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
@@ -173,6 +309,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dc4a6daa_c2e3e7f5",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "The \"LLM coding agent re-auditing the file\" aside does not belong in a developer guide; please trim.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "54786b6d_ade0aa08",
         "filename": "docs/developer-guides/migrating-from-schemanode.rst",
         "patchSetId": 4
@@ -182,6 +335,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "No *EffectiveStatement interface extends MandatoryAware - this only works because the implementation classes also implement the old-model interfaces. That is exactly the hidden old-model coupling this guide tells people to remove, not a redundant bridge. Use findFirstEffectiveSubstatementArgument(MandatoryEffectiveStatement.class) or drop the example.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01ef1593_64835aee",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "No *EffectiveStatement interface extends MandatoryAware - this only works because the implementation classes also implement the old-model interfaces. That is exactly the hidden old-model coupling this guide tells people to remove, not a redundant bridge. Use findFirstEffectiveSubstatementArgument(MandatoryEffectiveStatement.class) or drop the example.",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
@@ -207,6 +377,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4453ca7a_21326150",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "This branch/rebase anecdote reads like a project retrospective, not a developer guide. Please cut to one sentence or remove (same for the rebasing bullet in the rollout section).",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "525fbb8f_17228d00",
         "filename": "docs/developer-guides/migrating-from-schemanode.rst",
         "patchSetId": 4
@@ -216,6 +403,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "DataSchemaCompat is pattern 4, not pattern 2.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "954ce4fc_b93907f5",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "DataSchemaCompat is pattern 4, not pattern 2.",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
@@ -241,6 +445,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f7c4d821_63122edf",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 679,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "ActionEffectiveStatement does not extend ActionDefinition; instanceof ActionDefinition relies on implementation detail. Return List\u003cActionEffectiveStatement\u003e and drop the ActionDefinition check - otherwise the guide recommends the anti-pattern.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ff1f6b4c_a482070e",
         "filename": "docs/developer-guides/migrating-from-schemanode.rst",
         "patchSetId": 4
@@ -250,6 +471,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "See comment on the converging-branches paragraph: rebase advice is generic git hygiene, not migration guidance.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd2aba0d_46181ddd",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "See comment on the converging-branches paragraph: rebase advice is generic git hygiene, not migration guidance.",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
@@ -275,6 +513,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "21cd4d89_b9c3b264",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 754,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
+      "side": 1,
+      "message": "\"Nothing known at the moment\" adds nothing; drop the section.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e21b596e_71166ee3",
         "filename": "docs/developer-guides/migrating-from-schemanode.rst",
         "patchSetId": 4
@@ -284,6 +539,23 @@
         "id": 8144
       },
       "writtenOn": "2026-12-04T11:46:19Z",
+      "side": 1,
+      "message": "LIGHTY-444/448/449/457 are unlinked; if this is a non-public Jira, upstream readers cannot follow them. Link a public tracker or drop.",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dab31c7d_95720be9",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 767,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T11:48:40Z",
       "side": 1,
       "message": "LIGHTY-444/448/449/457 are unlinked; if this is a non-public Jira, upstream readers cannot follow them. Link a public tracker or drop.",
       "revId": "98910c458c995b4d34b310530e1d57d81192f202",
