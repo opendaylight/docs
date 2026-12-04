@@ -326,6 +326,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "20a528f4_411069a0",
+        "filename": "docs/developer-guides/migrating-from-schemanode.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-04T12:25:43Z",
+      "side": 1,
+      "message": "Correction to my comment above: default-value layering is not a reason for this bridge either. AbstractCodecFactory.codecFor() takes TypeDefinitionAware, which is sealed and permits both TypedDataSchemaNode and TypeDefinitionCompat (extended by TypeEffectiveStatement). What a leaf\u0027s typeDefinition() adds on top of typeStatement().typeDefinition() (ConcreteTypes.typeOf(): default, description, reference, status, units, leaf QName) is metadata that does not affect value parsing/serialization. So this is most likely not a \"no equivalent\" boundary at all: codecs.codecFor(leaf.typeStatement(), resolver) should work without the TypedDataSchemaNode cast. Please drop this example from pattern 8 (or verify and turn it into a positive migration example).",
+      "parentUuid": "5dd15b26_4a254d2e",
+      "revId": "98910c458c995b4d34b310530e1d57d81192f202",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bd88c15e_f3b6288a",
         "filename": "docs/developer-guides/migrating-from-schemanode.rst",
         "patchSetId": 4
