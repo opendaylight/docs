@@ -16,6 +16,23 @@
       "message": "why we have also WIP patch?",
       "revId": "200bf30f5cba8f21c766e521cbe743534fc9d305",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "787fa444_d08bfdde",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-09T14:21:25Z",
+      "side": 1,
+      "message": "Major findings:\n1. Pattern 8 is wrong for yangtools 16.1.0, which is the version this guide upgrades to. 16.1.0 added typeDefinition() to the leaf and leaf-list statements (commit a6f794e465), and it applies the leaf\u0027s default value. So the old-model cast the guide calls a \"permanent boundary\" is no longer needed.\n2. One finding from the previous round is still unfixed. The guide says only Module and Submodule guarantee asEffectiveStatement(), but 24 old-model types do in 16.1.0. The javap advice in pattern 7 should go.",
+      "revId": "200bf30f5cba8f21c766e521cbe743534fc9d305",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     }
   ]
 }
