@@ -18,6 +18,24 @@
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "70b09200_e71e3df7",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "692da505_6d51da09",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "9094e5a0_2b1b82f9",
@@ -31,6 +49,24 @@
       "writtenOn": "2026-12-16T14:18:01Z",
       "side": 1,
       "message": "Please split this section into (a) what the upgrade to 16.x requires, e.g. code using UnknownSchemaNode no longer compiles after YANGTOOLS-1771 (please say what replaces it), and (b) the optional migration advice. As written, a reader cannot tell whether the nine patterns are required for Manganese or not.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fdedd1c6_49b1ef03",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "9094e5a0_2b1b82f9",
       "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
@@ -52,6 +88,24 @@
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "091c03ee_a40c05a3",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "ac154c78_122fecce",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "34577b8c_d68c2e2a",
@@ -65,6 +119,24 @@
       "writtenOn": "2026-12-16T14:18:01Z",
       "side": 1,
       "message": "Worth adding: argument() is typed QName only when the static type is SchemaTreeEffectiveStatement\u003c?\u003e (or more specific). On EffectiveStatement\u003c?, ?\u003e it returns Object, which leads to `(QName) statement.argument()` casts all over the code (that is exactly what happened in lighty-yang-validator #423). Recommend typing fields and parameters as SchemaTreeEffectiveStatement\u003c?\u003e, so no cast is needed.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06811d5d_bfb7a892",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "34577b8c_d68c2e2a",
       "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
@@ -86,6 +158,24 @@
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "d63cd2eb_53feeeee",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "76b72586_3aaeed15",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "47bde057_dfe593c3",
@@ -99,6 +189,24 @@
       "writtenOn": "2026-12-16T14:18:01Z",
       "side": 1,
       "message": "Note for readers: ChoiceEffectiveStatement extends DataTreeAwareEffectiveStatement, so it is already a SchemaTreeAwareEffectiveStatement. An extra `else if (x instanceof ChoiceEffectiveStatement)` after this check can never run. This is worth one sentence, since old-model walks always had a separate choice branch and people tend to copy it over.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad6047c2_6a544ceb",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "47bde057_dfe593c3",
       "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
@@ -120,6 +228,24 @@
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "6518b683_8ed67085",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "e3361a9f_778216c1",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "6117b3e8_5ad1a06e",
@@ -133,6 +259,24 @@
       "writtenOn": "2026-12-16T14:18:01Z",
       "side": 1,
       "message": "I disagree with this sentence. The typed accessors (KeyEffectiveStatement.OptionalIn.keyStatement(), Min/MaxElementsEffectiveStatement.OptionalIn, Reference/DescriptionEffectiveStatement.OptionalIn, Input/OutputEffectiveStatement.MandatoryIn, TypeEffectiveStatement.MandatoryIn) are the direction yangtools is taking. They are type-safe, cheaper than a generic search, and pattern 3 already uses inputStatement(). Please recommend them first and keep the generic find*/filter* for statements that have no such trait (status, mandatory, config, when, must).\n\nAlso for must: filter on MustEffectiveStatement, not MustDefinition. filterEffectiveStatements(MustDefinition.class) only works because the RI class also implements the old-model interface.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f515addf_dcb7ffb7",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "6117b3e8_5ad1a06e",
       "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
@@ -154,6 +298,24 @@
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b3f7645_67deda19",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "5ab9f701_81b21819",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "442cabae_81d66f84",
@@ -167,6 +329,24 @@
       "writtenOn": "2026-12-16T14:18:01Z",
       "side": 1,
       "message": "Please add the boundaries that do exist in 16.1.0:\n- effectiveConfig(): there is no public EffectiveStatement-side equivalent (inheritance is resolved only in the RI mixin). yangtools itself reads it from DataSchemaNode (SchemaAwareApplyOperation, MandatoryLeafEnforcer), so bridge through toDataSchemaNode().\n- Codecs and parser utilities: XmlCodecFactory.codecFor() and ParserStreamUtils still take old-model types.\n- `uses`: there IS an equivalent. Instead of the deprecated isAddedByUses() plus guessing the grouping, read the parent\u0027s UsesEffectiveStatement substatements (argument \u003d grouping QName), as yangtools\u0027 binding generator does in DataContainerGenerator.linkUsesDependencies().",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5459fff_22b232b4",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "442cabae_81d66f84",
       "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
@@ -188,6 +368,24 @@
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8e2e880_7d6e9a06",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "668c9556_21e88ef8",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "a1611f26_a4d8cb19",
@@ -201,6 +399,24 @@
       "writtenOn": "2026-12-16T14:18:01Z",
       "side": 1,
       "message": "Missing piece for tools that compare two models (diff/compatibility checkers): effective statements and old-model nodes from two separately parsed EffectiveModelContexts are never equal(), even when the content is identical. Compare by argument() (or by QName local name across revisions) instead. lighty-yang-validator\u0027s CheckUpdateFrom had exactly this bug for rpc/notification, and probably for must too.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a27f921_46d727bc",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "a1611f26_a4d8cb19",
       "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
@@ -222,6 +438,24 @@
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "38e1a050_64983254",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "608d9f52_362b351b",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "e7c9c439_86ad3b33",
@@ -235,6 +469,24 @@
       "writtenOn": "2026-12-16T14:18:01Z",
       "side": 1,
       "message": "The title and the first half of this pattern (\"some of them will turn out to already be redundant ... support the direct cast\") encourage removing toDataSchemaNode() bridges in favour of direct casts. That is exactly the change we had to ask to be reverted in lighty-yang-validator #423 (commit \"Drop redundant DataSchemaCompat bridges\"). The warning about old-model instanceof is good but comes too late. Please rephrase the pattern as \"replace bridges with EffectiveStatement-native lookups\", and state up front that a bridge is redundant only if it is replaced by an EffectiveStatement-side API, never by a cast to an old-model type.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65fdc9b9_d68bd032",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 521,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:46Z",
+      "side": 1,
+      "message": "Please address this.",
+      "parentUuid": "e7c9c439_86ad3b33",
       "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
       "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
     }
