@@ -1,0 +1,242 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "692da505_6d51da09",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "\"Morally deprecated\" is vague in an upgrade guide. Please list what is actually @Deprecated in 16.1.0 and which replacement to use: AddedByUsesAware (forRemoval since 7.0.9) -\u003e UsesEffectiveStatement, CopyableNode (since 8.0.0; DataSchemaNode.isAugmenting()/isAddedByUses()), DataSchemaNode.isConfiguration() (forRemoval) -\u003e effectiveConfig(). Readers need to know what will break, not only what is preferred.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9094e5a0_2b1b82f9",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "Please split this section into (a) what the upgrade to 16.x requires, e.g. code using UnknownSchemaNode no longer compiles after YANGTOOLS-1771 (please say what replaces it), and (b) the optional migration advice. As written, a reader cannot tell whether the nine patterns are required for Manganese or not.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac154c78_122fecce",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "\"not just this one\": which one? This is the platform upgrade guide, so there is no \"this project\" here. Please drop it.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34577b8c_d68c2e2a",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "Worth adding: argument() is typed QName only when the static type is SchemaTreeEffectiveStatement\u003c?\u003e (or more specific). On EffectiveStatement\u003c?, ?\u003e it returns Object, which leads to `(QName) statement.argument()` casts all over the code (that is exactly what happened in lighty-yang-validator #423). Recommend typing fields and parameters as SchemaTreeEffectiveStatement\u003c?\u003e, so no cast is needed.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76b72586_3aaeed15",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "Missing piece: SchemaInferenceStack. Most real walks need the current position (for Absolute paths, leafref/identityref resolution, codecs), and SchemaInferenceStack is what yangtools and netconf use for that. Please document its main pitfall: enterDataTree() only finds data-tree nodes, so it throws IllegalArgumentException for choice/case and for rpc/notification/action. Those need enterSchemaTree(). Mixing the two on the same path is a common bug; it caused a crash in CheckUpdateFrom in lighty-yang-validator #423. Also mention EffectiveModelContext.findSchemaTreeNode(SchemaNodeIdentifier) and ModuleEffectiveStatement.findSchemaTreeNode() for one-off lookups, instead of building a stack.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47bde057_dfe593c3",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "Note for readers: ChoiceEffectiveStatement extends DataTreeAwareEffectiveStatement, so it is already a SchemaTreeAwareEffectiveStatement. An extra `else if (x instanceof ChoiceEffectiveStatement)` after this check can never run. This is worth one sentence, since old-model walks always had a separate choice branch and people tend to copy it over.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3361a9f_778216c1",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "This recommends dataChildren()/actionChildren() as helpers in each class. In practice that produced five slightly different copies in one project. Please recommend one shared helper (or a small utility class). Also, actionChildren() should return ActionEffectiveStatement and not cast to ActionDefinition: that `instanceof` only succeeds because the RI class implements both interfaces.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6117b3e8_5ad1a06e",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "I disagree with this sentence. The typed accessors (KeyEffectiveStatement.OptionalIn.keyStatement(), Min/MaxElementsEffectiveStatement.OptionalIn, Reference/DescriptionEffectiveStatement.OptionalIn, Input/OutputEffectiveStatement.MandatoryIn, TypeEffectiveStatement.MandatoryIn) are the direction yangtools is taking. They are type-safe, cheaper than a generic search, and pattern 3 already uses inputStatement(). Please recommend them first and keep the generic find*/filter* for statements that have no such trait (status, mandatory, config, when, must).\n\nAlso for must: filter on MustEffectiveStatement, not MustDefinition. filterEffectiveStatements(MustDefinition.class) only works because the RI class also implements the old-model interface.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ab9f701_81b21819",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "Please add the opposite rule explicitly: never cast an EffectiveStatement to an old-model interface (TypedDataSchemaNode, MandatoryAware, ElementCountConstraintAware, DocumentedNode.WithStatus, ActionDefinition, ...). It works today only because yang-model-ri classes implement both hierarchies, and DataSchemaCompat (YANGTOOLS-1250) exists precisely so they can stop doing so. Safe options: the covariant toDataSchemaNode() (LeafEffectiveStatement.toDataSchemaNode() returns LeafSchemaNode, ListEffectiveStatement returns ListSchemaNode, ...), or the yangtools pattern from XmlParserStream.coerceAsParent(): `case DataSchemaNode data -\u003e data; case DataSchemaCompat\u003c?, ?\u003e compat -\u003e compat.toDataSchemaNode();`.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "442cabae_81d66f84",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "Please add the boundaries that do exist in 16.1.0:\n- effectiveConfig(): there is no public EffectiveStatement-side equivalent (inheritance is resolved only in the RI mixin). yangtools itself reads it from DataSchemaNode (SchemaAwareApplyOperation, MandatoryLeafEnforcer), so bridge through toDataSchemaNode().\n- Codecs and parser utilities: XmlCodecFactory.codecFor() and ParserStreamUtils still take old-model types.\n- `uses`: there IS an equivalent. Instead of the deprecated isAddedByUses() plus guessing the grouping, read the parent\u0027s UsesEffectiveStatement substatements (argument \u003d grouping QName), as yangtools\u0027 binding generator does in DataContainerGenerator.linkUsesDependencies().",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "668c9556_21e88ef8",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "This is not accurate. The base identities declared on an identity are available as its BaseEffectiveStatement substatements, and argument() is the base identity\u0027s QName. Comparing base identities between two revisions only needs those QNames. Only resolving them to the full identity definitions needs toSchemaNode() (or ModuleEffectiveStatement.identities()). Please reword it, otherwise readers will keep a bridge they don\u0027t need.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1611f26_a4d8cb19",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "Missing piece for tools that compare two models (diff/compatibility checkers): effective statements and old-model nodes from two separately parsed EffectiveModelContexts are never equal(), even when the content is identical. Compare by argument() (or by QName local name across revisions) instead. lighty-yang-validator\u0027s CheckUpdateFrom had exactly this bug for rpc/notification, and probably for must too.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "608d9f52_362b351b",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "\"boundaries carried forward from an older version of this guide\" refers to earlier versions of this document. Readers of the published guide never saw those. Please just state the 16.1.0 fact: LeafEffectiveStatement/LeafListEffectiveStatement implement TypeDefinitionCompat.WithQNameArgument, so typeDefinition() (with default layering) is available directly. For readers still on 15.x, the safe bridge is the covariant leaf.toDataSchemaNode().typeDefinition(), not a cast.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7c9c439_86ad3b33",
+        "filename": "docs/release-notes/upgrade-process.rst",
+        "patchSetId": 8
+      },
+      "lineNbr": 521,
+      "author": {
+        "id": 8144
+      },
+      "writtenOn": "2026-12-16T14:18:01Z",
+      "side": 1,
+      "message": "The title and the first half of this pattern (\"some of them will turn out to already be redundant ... support the direct cast\") encourage removing toDataSchemaNode() bridges in favour of direct casts. That is exactly the change we had to ask to be reverted in lighty-yang-validator #423 (commit \"Drop redundant DataSchemaCompat bridges\"). The warning about old-model instanceof is good but comes too late. Please rephrase the pattern as \"replace bridges with EffectiveStatement-native lookups\", and state up front that a bridge is redundant only if it is replaced by an EffectiveStatement-side API, never by a cast to an old-model type.",
+      "revId": "92604a9402627c5ce3f6ded47cbb44d857544ecb",
+      "serverId": "7fc14799-209e-464c-9743-7a06c2c21a81"
+    }
+  ]
+}
