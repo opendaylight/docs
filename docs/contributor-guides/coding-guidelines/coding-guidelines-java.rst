@@ -373,6 +373,129 @@ Additional Resources
    https://google.github.io/styleguide/javaguide.html
 -  `How to set Checkstyle up in IntelliJ old wiki page <https://wiki-archive.opendaylight.org/view/How_to_set_Checkstyle_up_in_IntelliJ>`__
 
+Comments
+========
+
+Comments follow the Google Java Style Guide, see
+`4.8.6 Comments <https://google.github.io/styleguide/javaguide.html#s4.8.6-comments>`__
+and `7 Javadoc <https://google.github.io/styleguide/javaguide.html#s7-javadoc>`__.
+The Google guide does not prescribe the capitalization or punctuation of
+implementation comments and leaves it to the author's decision. OpenDaylight
+projects recommend the conventions below to keep comments uniform.
+
+Implementation comments
+-----------------------
+
+-  Indent comments at the same level as the surrounding code.
+-  Use ``//`` comments inside method bodies; avoid ``/* ... */`` there.
+-  Put a single space after ``//``.
+-  Start the comment with a capital letter, unless the first word is an
+   identifier, keyword or other literal that must keep its case. This is
+   a recommendation rather than a strict rule: the Google
+   `block comment style <https://google.github.io/styleguide/javaguide.html#s4.8.6.1-block-comment-style>`__
+   rules do not mandate capitalization, leaving the choice to the author,
+   and Checkstyle does not enforce it. The Google guide itself uses
+   a lower-case standalone comment, ``// fall through``, in its
+   `Fall-through: commented <https://google.github.io/styleguide/javaguide.html#4842-fall-through-commented>`__
+   example. Still, the Google examples follow the same split as
+   OpenDaylight code: standalone comments are mostly capitalized, such as
+   ``// Constants`` in
+   `Constant names <https://google.github.io/styleguide/javaguide.html#s5.2.4-constant-names>`__,
+   while trailing comments are mostly lower case, such as
+   ``// because Joiner is immutable`` in the same example.
+-  Do not end a single-phrase comment with a period. A comment consisting of
+   several sentences is punctuated as normal prose.
+-  Explain *why* the code does something, not *what* it does; the code
+   already shows the latter.
+-  Do not leave commented-out code behind; git keeps the history.
+
+ .. code-block:: java
+
+   private Foo() {
+       // Hidden on purpose
+   }
+
+   // We need to close the transaction chain on all nodes, not only on the
+   // leader. Otherwise followers would leak their chains.
+   chain.close();
+
+   // yang-data is not a data tree node, hence it is skipped here
+   if (stmt instanceof YangDataEffectiveStatement) {
+       continue;
+   }
+
+Trailing comments
+-----------------
+
+Avoid trailing comments, i.e. comments following code on the same line;
+put the comment on its own line above the code instead. A short trailing
+comment is acceptable where it annotates a value in place, such as a unit on
+a constant or entries in a table of enum constants. Such comments are usually
+written in lower case.
+
+The Google guide permits trailing comments, see
+`4.8.6 Comments <https://google.github.io/styleguide/javaguide.html#s4.8.6-comments>`__;
+avoiding them is an OpenDaylight convention.
+
+ .. code-block:: java
+
+   // Acceptable: annotates a value in place
+   static final int MAX_HEADER_SIZE = 8192; // 8 KiB
+
+   enum State {
+       HEADER_ONE, // \n
+       HEADER_TWO, // #
+   }
+
+   // Avoid: describes the code, belongs on its own line above it
+   } else if (message instanceof NewReadTransactionRequest) { // master
+
+   // Avoid: marks the end of a block, a sign the method is too long
+   generator.writeEndObject(); // end of items
+
+``FIXME`` and ``TODO`` markers
+------------------------------
+
+-  Write markers in upper case followed by a colon: ``FIXME:`` or ``TODO:``.
+-  Use ``FIXME:`` for known defects or design problems which need to be
+   addressed, ``TODO:`` for possible improvements.
+-  Reference the related JIRA issue where one exists, so the marker can be
+   tracked.
+-  Both of the following forms are accepted:
+
+   -  the OpenDaylight form, prevailing in existing code: the JIRA issue key
+      followed by a colon and the explanation,
+   -  the Google form, see
+      `TODO comments <https://google.github.io/styleguide/javaguide.html#s4.8.6.2-todo-comments>`__:
+      a link to the issue followed by a hyphen and the explanation.
+
+ .. code-block:: java
+
+   // OpenDaylight form
+   // FIXME: NETCONF-1234: this should be an immutable map
+   // TODO: YANGTOOLS-1234: consider caching the result
+
+   // Google form
+   // FIXME: https://lf-opendaylight.atlassian.net/browse/NETCONF-1234 - Use an immutable map.
+   // TODO: https://lf-opendaylight.atlassian.net/browse/YANGTOOLS-1234 - Consider caching the result.
+
+   // Without an issue, either form reduces to the marker and the explanation
+   // TODO: consider caching the result
+
+Javadoc
+-------
+
+Javadoc is not mandatory, but if present it must be well formed. Checkstyle
+enforces most of the rules below.
+
+-  Start with a summary fragment beginning with a capital letter and ending
+   with a period, for example ``Returns the device identifier.``
+   Do not start it with ``This method returns`` or ``@return the``.
+-  Separate paragraphs with an empty line and start each following paragraph
+   with ``<p>`` immediately before the first word.
+-  Do not leave any ``@param``, ``@return`` or ``@throws`` description empty.
+-  Do not use ``{@inheritDoc}`` alone, see `{@inheritDoc} JavaDoc`_.
+
 Classes methods / fields ordering
 =================================
 
