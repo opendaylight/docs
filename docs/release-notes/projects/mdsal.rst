@@ -38,7 +38,7 @@ The following table lists the issues resolved in this release.
 
 .. jira_fixed_issues::
    :project: MDSAL
-   :versions: 16.0.0-16.0.3
+   :versions: 17.0.0-17.0.2
 
 Known Issues
 ============
@@ -46,4 +46,4 @@ The following table lists the known issues that exist in this release.
 
 .. jira_known_issues::
    :project: MDSAL
-   :versions: 16.0.0-16.0.3
+   :versions: 17.0.0-17.0.2

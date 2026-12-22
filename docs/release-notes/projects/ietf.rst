@@ -7,6 +7,8 @@ Overview
 This project acts an intermediary between the Internet Engineering Task Force and software projects implementing those
 standards, primarily under the umbrella of the OpenDaylight Project.
 
+The Manganese release ships IETF 3.0.1.
+
 Behavior/Feature Changes
 ========================
 See `project proposal <https://lf-opendaylight.atlassian.net/wiki/spaces/ODL/pages/282525740/IETF+Liaison+Project>`__

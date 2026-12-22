@@ -28,7 +28,7 @@ The following table lists the issues resolved in this release.
 
 .. jira_fixed_issues::
    :project: YANGTOOLS
-   :versions: 15.0.0-15.0.2
+   :versions: 16.0.0-16.1.0
 
 Known Issues
 ============
@@ -36,4 +36,4 @@ The following table lists the known issues that exist in this release.
 
 .. jira_known_issues::
    :project: YANGTOOLS
-   :versions: 15.0.0-15.0.2
+   :versions: 16.0.0-16.1.0

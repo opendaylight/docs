@@ -17,7 +17,8 @@ There are no deprecated or removed features.
 The initial project release - version 1.0.0 brings original `lighty.io <https://lighty.io/>`_
 based implementation to ODL environment.
 
-Release train 1.0.x maintains compatibility with Titanium, 2.0.x with Vanadium and 3.0.x with Chromium.
+Release train 1.0.x maintains compatibility with Titanium, 2.0.x with Vanadium,
+3.0.x with Chromium and 4.0.x with Manganese. The Manganese release ships gNMI 4.0.0.
 
 New Features
 ============

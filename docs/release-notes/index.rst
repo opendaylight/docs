@@ -42,6 +42,9 @@ Platform Release Notes
 Project Release Notes
 =====================
 
+ODL Parent maintains its own
+`15.0.2 release notes <https://github.com/opendaylight/odlparent/blob/master/docs/NEWS.rst#version-1502>`_.
+
 .. toctree::
    :glob:
    :maxdepth: 1
